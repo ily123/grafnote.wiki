@@ -1,8 +1,10 @@
 ### MVP
-- 1
-- 2
+- Notes - users can create notes
+- Folders - users can put notes into folders, and nest folders within other folders
 
 
 ### Stretch goals
-- 1
-- 2
+- Tags - users can assign tags to notes
+- Markdown editor - note text box has support for markdown
+- Autosave - notes are periodically autosaved
+- Search - search of note contents implemented with ts_vector instead of LIKE '%xyz%'
