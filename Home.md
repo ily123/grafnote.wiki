@@ -1,5 +1,6 @@
 Welcome to the authenticate-me wiki!
 
-### Wiki contents
+### Table of content
 
+- [Features](https://github.com/ily123/authenticate-me/wiki/Features)
 - [Database schema](https://github.com/ily123/authenticate-me/wiki/Database-schema)
