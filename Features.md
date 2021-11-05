@@ -7,4 +7,4 @@
 - Tags - users can assign tags to notes
 - Markdown editor - note text box has support for markdown
 - Autosave - notes are periodically autosaved
-- Search - search of note contents implemented with ts_vector instead of LIKE '%xyz%'
+- Search - search of note contents implemented with `ts_vector` instead of plain `LIKE '%xyz%'`
