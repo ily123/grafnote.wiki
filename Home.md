@@ -1,4 +1,4 @@
-<style color="red">Welcome to the authenticate-me wiki!</style>
+Welcome to GrafNote wiki!
 
 ### Table of content
 
