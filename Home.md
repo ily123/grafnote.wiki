@@ -5,3 +5,4 @@ Welcome to GrafNote wiki!
 - [Features](https://github.com/ily123/authenticate-me/wiki/Features)
 - [Database schema](https://github.com/ily123/authenticate-me/wiki/Database-schema)
 - [User stories](https://github.com/ily123/authenticate-me/wiki/User-stories)
+- [Backend API](https://github.com/ily123/authenticate-me/wiki/API)
