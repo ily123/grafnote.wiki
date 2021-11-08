@@ -1,4 +1,4 @@
-Welcome to the authenticate-me wiki!
+<style color="red">Welcome to the authenticate-me wiki!</style>
 
 ### Table of content
 
