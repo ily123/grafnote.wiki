@@ -1,3 +1,5 @@
+These are a rough outline of basic app functionality from the user perspective.
+
 ### Landing Page & Auth
 
 - As a potential user, I want to see a styled landing page that shows off the product, so I can decide if I am interested.
